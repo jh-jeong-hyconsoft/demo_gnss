@@ -1,0 +1,21 @@
+demo_gnss_from_odom:
+  ros__parameters:
+    odom_topic: "/base_controller/odom"
+    fix_topic: "/demo/navsatfix"
+    frame_id: "gps_link"
+
+    origin_latitude: 37.5665
+    origin_longitude: 126.9780
+    origin_altitude: 30.0
+
+    odom_to_enu_yaw_deg: 0.0
+    position_covariance: 9.0
+
+    publish_rate_hz: 5.0
+    publish_only_when_odom_received: true
+    use_odom_timestamp: true
+
+    add_noise: false
+    noise_stddev_m: 0.0
+
+    log_interval_sec: 5.0
